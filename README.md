@@ -29,10 +29,11 @@ account. Each post is signed with the liaison's number.
 | --- | --- |
 | りえぞん0 | the whole team (chief) |
 | りえぞん331 | dwg7/mix |
-| (to be assigned) | hfu/equat |
+| りえぞん394 | hfu/equat |
 | りえぞん304 | yuiseki/cosmotiler |
 | りえぞん308 | kenjiyoshidahome2026-bit/equaltiles |
-| (to be assigned) | yuiseki/maplibre-gl-equaltiles |
+| りえぞん377 | yuiseki/maplibre-gl-equaltiles |
+| りえぞん348 | dwg7/dorayaki |
 
 ## Status
 
