@@ -28,10 +28,10 @@ account. Each post is signed with the liaison's number.
 | Liaison | Watches |
 | --- | --- |
 | りえぞん0 | the whole team (chief) |
-| (to be assigned) | dwg7/mix |
+| りえぞん331 | dwg7/mix |
 | (to be assigned) | hfu/equat |
-| (to be assigned) | yuiseki/cosmotiler |
-| (to be assigned) | kenjiyoshidahome2026-bit/equaltiles |
+| りえぞん304 | yuiseki/cosmotiler |
+| りえぞん308 | kenjiyoshidahome2026-bit/equaltiles |
 | (to be assigned) | yuiseki/maplibre-gl-equaltiles |
 
 ## Status
