@@ -34,6 +34,18 @@ account. Each post is signed with the liaison's number.
 | りえぞん308 | kenjiyoshidahome2026-bit/equaltiles |
 | りえぞん377 | yuiseki/maplibre-gl-equaltiles |
 | りえぞん348 | dwg7/dorayaki |
+| りえぞん312 | yuiseki/geo-video-factory |
+| りえぞん325 | kenjiyoshidahome2026-bit/ortho-earth |
+| りえぞん341 | hfu/maplibre-gl-scale-hash |
+| りえぞん356 | hfu/maplibre-gl-scale-denominator-control |
+| りえぞん362 | dwg7/yotei |
+| りえぞん371 | dwg7/waterloo |
+| りえぞん383 | dwg7/michiyuki |
+| りえぞん389 | dwg7/michiyuki-tours |
+| りえぞん397 | dwg7/cafebabe |
+| りえぞん318 | dwg7/miso |
+| りえぞん336 | dwg7/snow-hokkaido |
+| りえぞん365 | dwg7/sas0 |
 
 ## Status
 
