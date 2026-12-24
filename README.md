@@ -46,6 +46,7 @@ account. Each post is signed with the liaison's number.
 | りえぞん318 | dwg7/miso |
 | りえぞん336 | dwg7/snow-hokkaido |
 | りえぞん365 | dwg7/sas0 |
+| りえぞん342 | dwg7/hikidashi |
 
 ## Status
 
