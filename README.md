@@ -48,6 +48,7 @@ account. Each post is signed with the liaison's number.
 | りえぞん365 | dwg7/sas0 |
 | りえぞん342 | dwg7/hikidashi |
 | りえぞん359 | hfu/maplibre-gl-tile-tachometer-control |
+| りえぞん345 | dwg7/tobe |
 
 ## Status
 
